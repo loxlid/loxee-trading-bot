@@ -2,6 +2,14 @@
 
 Binance Futures Scanner Bot - Auto trading dengan RSI + EMA strategy.
 
+## Installation
+
+```bash
+git clone https://github.com/loxlid/loxee-trading-bot.git
+cd loxee-trading-bot
+pip install -r requirements.txt
+```
+
 ## Features
 
 - 🔍 Scan 600+ futures pairs (exclude BTC/ETH)
